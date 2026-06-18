@@ -1,0 +1,6 @@
+{
+  "name": "Test Button",
+  "description": "An interactive button testing and customization workspace featuring animations, sound-free sensory feedback, and real-time click analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
